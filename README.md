@@ -317,10 +317,10 @@ design-system/
 │   ├── typings.d.ts             # declares that a `*.md` import resolves to a string
 │   ├── index.html
 │   ├── main.ts                  # bootstrapApplication(App, appConfig)
-│   ├── app/                     # Dev playground application
-│   │   ├── app.ts / .html       # Root shell + live component gallery
+│   ├── app/                     # Design-system application (library host)
+│   │   ├── app.ts / .html       # Root shell — placeholder pointing at playground + Storybook
 │   │   ├── app.config.ts        # provideBrowserGlobalErrorListeners, provideRouter
-│   │   ├── app.routes.ts        # empty — reserved for gallery pages
+│   │   ├── app.routes.ts        # empty — the host app has no routes
 │   │   └── atoms/
 │   │       └── button/          # button.ts, button.html, button.scss
 │   └── stories/
@@ -328,7 +328,11 @@ design-system/
 │       └── pages/
 │           ├── welcome/         # welcome.stories.ts — project status dashboard
 │           └── changelog/       # changelog.stories.ts — renders CHANGELOG.md
-├── angular.json                 # build, serve, test, storybook targets
+├── projects/
+│   └── playground/              # Demo app: one page per component folder (see Development)
+├── scripts/
+│   └── generate-playground-pages.mjs  # npm run playground:sync
+├── angular.json                 # workspace config: design-system + playground projects
 ├── tsconfig*.json               # strict TS + Angular compiler options
 ├── CHANGELOG.md                 # Keep a Changelog — single source of truth for releases
 └── documentation.json           # Compodoc output, consumed by Storybook docs
@@ -359,11 +363,14 @@ npm install
 
 | Script                    | Command                                        | What it does                                                          |
 | ------------------------- | ---------------------------------------------- | --------------------------------------------------------------------- |
-| `npm start`               | `ng serve`                                     | Dev server with the live component gallery on `http://localhost:4200` |
-| `npm run build`           | `ng build`                                     | Production build into `dist/design-system`                            |
+| `npm start`                | `ng serve`                                     | Dev server for the design-system app (library host) on `http://localhost:4200` |
+| `npm run playground`       | `ng serve playground`                          | Playground dev server with one demo page per component on `http://localhost:4200` |
+| `npm run build`            | `ng build`                                     | Production build into `dist/design-system`                            |
+| `npm run build:playground` | `ng build playground`                          | Production build of the playground into `dist/playground`             |
 | `npm run watch`           | `ng build --watch --configuration development` | Incremental unoptimized rebuild                                       |
 | `npm test`                | `ng test`                                      | Unit tests via `@angular/build:unit-test` (Vitest) — **no specs yet** |
 | `npm run typecheck`       | `tsc -p .storybook/tsconfig.json --noEmit`     | Type-checks app code, stories, and the Storybook config               |
+| `npm run playground:sync` | `node scripts/generate-playground-pages.mjs`   | Generates a demo page + route for every component folder in `src/app` |
 | `npm run storybook`       | `ng run design-system:storybook`               | Storybook on `http://localhost:6006`                                  |
 | `npm run build-storybook` | `ng run design-system:build-storybook`         | Static Storybook into `storybook-static/`                             |
 | `npm run version:patch`   | `npm version patch`                            | Bump `0.1.0` → `0.1.1`, commit, and tag                               |
@@ -374,11 +381,36 @@ npm install
 Both Storybook targets run **Compodoc** first and write `documentation.json` to the repo root, so
 the Storybook docs addon picks up source and description tabs automatically.
 
-### The dev playground
+### The playground project
 
-`npm start` serves a live gallery at `http://localhost:4200` covering all four button sizes, the
-loading state, all seven variants, and all seventeen icons. It is the fastest way to eyeball a
-change without opening Storybook.
+Component demos live in their own Angular project, `projects/playground`, registered in
+`angular.json` next to `design-system`. Its purpose is to test a component in isolation before it
+reaches Storybook: one demo page per component folder under `src/app/<tier>/<name>`, routed at
+`/<tier>/<name>` (e.g. `/atoms/button`), plus a home page at `/home` that lists every demo.
+
+```bash
+npm run playground
+```
+
+Serves the playground at `http://localhost:4200` (pass `-- --port 4201` if 4200 is busy). It
+imports the components through the TypeScript path alias `@design-system/*` → `src/app/*` (see
+`projects/playground/tsconfig.app.json`) and registers `src/styles.scss` as a second global style,
+so demos render with the exact design-system theme — tokens are never copied.
+
+New component folders are picked up by a small generator:
+
+```bash
+npm run playground:sync
+```
+
+It scans `src/app/{atoms,molecules,organisms}`, creates a seed page at
+`projects/playground/src/app/demo/<tier>/<name>/` for each component folder (written once and
+never overwritten), and regenerates `demo/inventory.ts` and `demo/demo.routes.ts` so the page
+appears on the home page and under its route. Enrich the seed pages with real demos; re-running
+the generator keeps your edits.
+
+The design-system app itself (`npm start`) no longer hosts a gallery: its root page is now a
+placeholder that points at the playground and Storybook.
 
 ### Storybook
 
