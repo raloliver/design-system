@@ -366,7 +366,7 @@ npm install
 | `npm start`                | `ng serve`                                     | Dev server for the design-system app (library host) on `http://localhost:4200` |
 | `npm run playground`       | `ng serve playground`                          | Playground dev server with one demo page per component on `http://localhost:4200` |
 | `npm run build`            | `ng build`                                     | Production build into `dist/design-system`                            |
-| `npm run build:playground` | `ng build playground`                          | Production build of the playground into `dist/playground`             |
+| `npm run playground:build` | `ng build playground`                          | Production build of the playground into `dist/playground`             |
 | `npm run watch`           | `ng build --watch --configuration development` | Incremental unoptimized rebuild                                       |
 | `npm test`                | `ng test`                                      | Unit tests via `@angular/build:unit-test` (Vitest) — **no specs yet** |
 | `npm run typecheck`       | `tsc -p .storybook/tsconfig.json --noEmit`     | Type-checks app code, stories, and the Storybook config               |
