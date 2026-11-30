@@ -17,6 +17,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Selector prefix**: component selectors renamed from `app-*` to `ads-*` (`app-button` →
   `ads-button`, `app-root` → `ads-root`), and the design-system project prefix in `angular.json`
   is now `ads`. Templates and stories that still use the old `app-*` selectors must be updated.
+- **Angular 22**: upgraded `@angular/*`, `@angular-devkit/*`, `@angular/cli` and `@angular/build`
+  to 22.3.0, TypeScript to 6.0.3, and `@types/node` to 26.6.11. The v22 migrations added
+  `ChangeDetectionStrategy.Eager` to the root components and suppressed the
+  `nullishCoalescingNotNullable` / `optionalChainNotNullable` extended diagnostics in the app
+  tsconfigs.
 
 ## [0.1.0] - 2026-09-25
 

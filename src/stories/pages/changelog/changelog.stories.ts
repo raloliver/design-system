@@ -2,7 +2,7 @@
  * File: changelog.stories.ts
  * Project: @amde/design-system
  * Created: Friday, September 25th 2026, 8:10:00 pm
- * Last Modified: Monday, November 30th 2026, 3:19:15 pm
+ * Last Modified: Monday, November 30th 2026, 3:33:53 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -71,6 +71,9 @@ const RELEASES: Release[] = [
         items: [
           {
             text: 'Selector prefix: component selectors renamed from app-* to ads-* (app-button → ads-button, app-root → ads-root), and the design-system project prefix in angular.json is now ads. Templates and stories that still use the old app-* selectors must be updated.',
+          },
+          {
+            text: 'Angular 22: upgraded @angular/*, @angular-devkit/*, @angular/cli and @angular/build to 22.3.0, TypeScript to 6.0.3, and @types/node to 26.6.11. The v22 migrations added ChangeDetectionStrategy.Eager to the root components and suppressed the nullishCoalescingNotNullable / optionalChainNotNullable extended diagnostics in the app tsconfigs.',
           },
         ],
       },

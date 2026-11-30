@@ -1,8 +1,8 @@
 /*
  * File: button.demo-page.ts
- * Project: playground
- * Created: Sunday, November 30th 2026
- * Last Modified: Sunday, November 30th 2026
+ * Project: @amde/design-system
+ * Created: Monday, November 30th 2026, 11:22:46 am
+ * Last Modified: Monday, November 30th 2026, 4:02:30 pm
  * Copyright © 2026 AMDE Agência
  *
  * Demo page for src/app/atoms/button. Seeded by
@@ -10,12 +10,11 @@
  * generator never overwrites an existing page.
  */
 
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { Button } from '@design-system/atoms/button/button';
 
 @Component({
   selector: 'playground-button-demo',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [Button],
   templateUrl: './button.demo-page.html',
   styleUrl: './button.demo-page.scss',

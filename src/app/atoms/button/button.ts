@@ -2,11 +2,11 @@
  * File: button.ts
  * Project: design-system
  * Created: Friday, August 28th 2026, 9:27:01 am
- * Last Modified: Monday, November 30th 2026, 2:56:41 pm
+ * Last Modified: Monday, November 30th 2026, 4:02:30 pm
  * Copyright © 2026 AMDE Agência
  */
 
-import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import { Component, computed, input, output } from '@angular/core';
 
 type ButtonSize = 'sm' | 'md' | 'lg' | 'xl';
 
@@ -161,7 +161,6 @@ const ICON_PATHS: Record<string, string> = {
 
 @Component({
   selector: 'ads-button',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './button.html',
   styleUrl: './button.scss',
 })

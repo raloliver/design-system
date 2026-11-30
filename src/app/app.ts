@@ -2,7 +2,7 @@
  * File: app.ts
  * Project: @amde/design-system
  * Created: Friday, August 28th 2026, 9:20:44 am
- * Last Modified: Monday, November 30th 2026, 2:56:41 pm
+ * Last Modified: Monday, November 30th 2026, 4:02:30 pm
  * Copyright © 2026 AMDE Agência
  *
  * The demo gallery moved to the playground project (projects/playground);
