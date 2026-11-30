@@ -9,8 +9,9 @@
     "components": [
         {
             "name": "App",
-            "id": "component-App-8026bb422db890088999d0d832c98dc53728ca2044acb12ffe60c8e86e48d47ef41ec4fdb969166b3229ef866133ad87cf5716dc293eb5432fe85c6949080b6b",
+            "id": "component-App-369071a9b78c8771e13dd60216baabff2041e23a329443f7661c995693c0ac4cf6ccfa9509223c5a0a1eb4e11f9ce3266f96b9847ef3b9be7a2ff5d77d612313",
             "file": "src/app/app.ts",
+            "changeDetection": "ChangeDetectionStrategy.Eager",
             "encapsulation": [],
             "entryComponents": [],
             "inputs": [],
@@ -40,7 +41,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 20,
+                    "line": 21,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -59,7 +60,7 @@
             "description": "",
             "rawdescription": "\n",
             "type": "component",
-            "sourceCode": "import { Component, signal } from '@angular/core';\n\n@Component({\n  selector: 'ads-root',\n  templateUrl: './app.html',\n  styleUrl: './app.scss',\n})\nexport class App {\n  protected readonly title = signal('design-system');\n}\n",
+            "sourceCode": "import { Component, signal, ChangeDetectionStrategy } from '@angular/core';\n\n@Component({\n  selector: 'ads-root',\n  templateUrl: './app.html',\n  changeDetection: ChangeDetectionStrategy.Eager,\n  styleUrl: './app.scss',\n})\nexport class App {\n  protected readonly title = signal('design-system');\n}\n",
             "styleUrl": "./app.scss",
             "assetsDirs": [],
             "styleUrlsData": [
@@ -74,7 +75,7 @@
                 "incoming": [],
                 "outgoing": []
             },
-            "templateData": "<!--\nFile: app.html\nProject: @amde/design-system\nCreated: Friday, August 28th 2026, 9:20:44 am\nLast Modified: Monday, November 30th 2026, 2:19:58 pm\nCopyright © 2026 AMDE Agência\n\nThe all-in-one demo gallery moved to the playground project. This page only\npoints at the two live surfaces: the playground dev server and Storybook.\n-->\n\n<div\n  class=\"flex min-h-dvh flex-col items-center justify-center gap-4 bg-white font-sans text-slate-900 antialiased\"\n>\n  <p class=\"text-xs font-semibold uppercase tracking-[0.2em] text-primary-600\">Design System</p>\n  <h1 class=\"text-4xl font-bold tracking-tight\">{{ title() }}</h1>\n  <p class=\"max-w-xl text-center text-sm leading-relaxed text-slate-600\">\n    This application hosts the component library source. Component demos live in the playground\n    project; this page is only a placeholder.\n  </p>\n  <div class=\"mt-2 space-y-1 text-center text-sm text-slate-600\">\n    <p>\n      <code class=\"rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs\">npm run playground</code>\n      → http://localhost:4200\n    </p>\n    <p>\n      <code class=\"rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs\">npm run storybook</code>\n      → http://localhost:6006\n    </p>\n  </div>\n</div>\n"
+            "templateData": "<!--\r\nFile: app.html\r\nProject: @amde/design-system\r\nCreated: Friday, August 28th 2026, 9:20:44 am\r\nLast Modified: Monday, November 30th 2026, 2:19:58 pm\r\nCopyright © 2026 AMDE Agência\r\n\r\nThe all-in-one demo gallery moved to the playground project. This page only\r\npoints at the two live surfaces: the playground dev server and Storybook.\r\n-->\r\n\r\n<div\r\n  class=\"flex min-h-dvh flex-col items-center justify-center gap-4 bg-white font-sans text-slate-900 antialiased\"\r\n>\r\n  <p class=\"text-xs font-semibold uppercase tracking-[0.2em] text-primary-600\">Design System</p>\r\n  <h1 class=\"text-4xl font-bold tracking-tight\">{{ title() }}</h1>\r\n  <p class=\"max-w-xl text-center text-sm leading-relaxed text-slate-600\">\r\n    This application hosts the component library source. Component demos live in the playground\r\n    project; this page is only a placeholder.\r\n  </p>\r\n  <div class=\"mt-2 space-y-1 text-center text-sm text-slate-600\">\r\n    <p>\r\n      <code class=\"rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs\">npm run playground</code>\r\n      → http://localhost:4200\r\n    </p>\r\n    <p>\r\n      <code class=\"rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs\">npm run storybook</code>\r\n      → http://localhost:6006\r\n    </p>\r\n  </div>\r\n</div>\r\n"
         },
         {
             "name": "Button",

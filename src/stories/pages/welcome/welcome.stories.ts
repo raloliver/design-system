@@ -2,7 +2,7 @@
  * File: welcome.stories.ts
  * Project: design-system
  * Created: Friday, September 25th 2026, 7:07:25 pm
- * Last Modified: Monday, November 30th 2026, 2:56:41 pm
+ * Last Modified: Monday, November 30th 2026, 3:33:53 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -28,8 +28,8 @@ type Story = StoryObj;
 
 const STACK = [
   { label: 'Package', value: `${name} v${version}`, detail: 'read from package.json' },
-  { label: 'Framework', value: 'Angular 21.2', detail: 'standalone, signals, zoneless-ready' },
-  { label: 'Language', value: 'TypeScript 5.9', detail: 'strict mode' },
+  { label: 'Framework', value: 'Angular 22.3', detail: 'standalone, signals, zoneless-ready' },
+  { label: 'Language', value: 'TypeScript 6.0', detail: 'strict mode' },
   { label: 'Styling', value: 'Tailwind CSS 4.3', detail: 'CSS-first @theme, no JS config' },
   { label: 'Catalogue', value: 'Storybook 10.6', detail: 'Angular + a11y, docs & links addons' },
   { label: 'API docs', value: 'Compodoc', detail: 'documentation.json at the repo root' },

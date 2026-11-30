@@ -5,10 +5,10 @@ An Angular design system built with Tailwind CSS v4, published as a standalone n
 Component library, design tokens, and a Storybook catalogue for building consistent product
 interfaces at [AMDE Agência](https://github.com/amdebr).
 
-[![Angular](https://img.shields.io/badge/Angular-21.2-DD0031?logo=angular&logoColor=white)](https://angular.dev)
+[![Angular](https://img.shields.io/badge/Angular-22.3-DD0031?logo=angular&logoColor=white)](https://angular.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Storybook](https://img.shields.io/badge/Storybook-10.6-FF4785?logo=storybook&logoColor=white)](https://storybook.js.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 ---
@@ -23,7 +23,7 @@ interfaces at [AMDE Agência](https://github.com/amdebr).
 |            |                                            |
 | ---------- | ------------------------------------------ |
 | Version    | `0.1.0` (unpublished)                      |
-| Angular    | 21.2 (peer range)                          |
+| Angular    | 22.3 (peer range)                          |
 | Components | 1 documented (`Button`) — more in progress |
 | Tokens     | 50 colour tokens across 5 families         |
 | Stories    | 26 across 3 files                          |
@@ -35,10 +35,10 @@ interfaces at [AMDE Agência](https://github.com/amdebr).
 
 | Layer           | Choice                                    | Notes                                                                                   |
 | --------------- | ----------------------------------------- | --------------------------------------------------------------------------------------- |
-| Framework       | **Angular 21.2**                          | Standalone components, signal APIs, zoneless (no `zone.js`)                             |
+| Framework       | **Angular 22.3**                          | Standalone components, signal APIs, zoneless (no `zone.js`)                             |
 | Component model | Standalone + `OnPush`                     | No `NgModule`s anywhere in the library                                                  |
 | State           | Signal APIs                               | `input()`, `input.required()`, `output()`, `computed()` — no decorators                 |
-| Language        | **TypeScript 5.9**                        | `strict`, `strictTemplates`, `noImplicitOverride`, `noPropertyAccessFromIndexSignature` |
+| Language        | **TypeScript 6.0**                        | `strict`, `strictTemplates`, `noImplicitOverride`, `noPropertyAccessFromIndexSignature` |
 | Styling         | **Tailwind CSS 4.3**                      | CSS-first config via `@theme` — there is no `tailwind.config.js`                        |
 | Build           | `@angular/build` (esbuild)                | `module: preserve`, `target: ES2022`                                                    |
 | Catalogue       | **Storybook 10.6** (`@storybook/angular`) | Addons: a11y, docs, links. Version read from `package.json`                             |
@@ -66,8 +66,8 @@ dedupes against the host application's version.
 ```json
 {
   "peerDependencies": {
-    "@angular/common": ">=21.0.0 <22.0.0",
-    "@angular/core": ">=21.0.0 <22.0.0"
+    "@angular/common": ">=22.0.0 <23.0.0",
+    "@angular/core": ">=22.0.0 <23.0.0"
   }
 }
 ```
@@ -352,7 +352,7 @@ Components follow an **atomic** taxonomy, mirroring Brad Frost's classification:
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 20.19+ (or 22.12+)
 - npm 10.8 (`npm@10.8.2` is pinned via `packageManager`)
 
 ```bash
