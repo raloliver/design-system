@@ -2,7 +2,7 @@
  * File: button.ts
  * Project: design-system
  * Created: Friday, August 28th 2026, 9:27:01 am
- * Last Modified: Friday, September 25th 2026, 2:12:06 pm
+ * Last Modified: Monday, November 30th 2026, 2:56:41 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -160,7 +160,7 @@ const ICON_PATHS: Record<string, string> = {
 };
 
 @Component({
-  selector: 'app-button',
+  selector: 'ads-button',
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './button.html',
   styleUrl: './button.scss',

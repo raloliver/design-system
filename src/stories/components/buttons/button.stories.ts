@@ -2,7 +2,7 @@
  * File: button.stories.ts
  * Project: design-system
  * Created: Friday, September 25th 2026, 6:29:47 pm
- * Last Modified: Friday, September 25th 2026, 7:20:00 pm
+ * Last Modified: Monday, November 30th 2026, 2:56:41 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -30,12 +30,12 @@ A versatile button component with multiple variants, sizes, and states. Built wi
 
 ## Usage
 \`\`\`html
-<app-button 
+<ads-button 
   label="Click me" 
   variant="primary" 
   size="md"
   (pressed)="onButtonClick($event)">
-</app-button>
+</ads-button>
 \`\`\`
         `,
       },
@@ -318,18 +318,18 @@ export const SaveAndCancel: Story = {
   render: () => ({
     template: `
       <div class="flex gap-3">
-        <app-button 
+        <ads-button 
           label="Cancel" 
           variant="secondary" 
           size="md"
           (pressed)="onCancel()">
-        </app-button>
-        <app-button 
+        </ads-button>
+        <ads-button 
           label="Save Changes" 
           variant="primary" 
           size="md"
           (pressed)="onSave()">
-        </app-button>
+        </ads-button>
       </div>
     `,
     props: {
@@ -350,30 +350,30 @@ export const ActionButtons: Story = {
   render: () => ({
     template: `
       <div class="flex gap-2">
-        <app-button 
+        <ads-button 
           label="Edit" 
           variant="outline" 
           size="sm"
           icon="edit"
           iconPosition="left"
           (pressed)="onEdit()">
-        </app-button>
-        <app-button 
+        </ads-button>
+        <ads-button 
           label="Delete" 
           variant="danger" 
           size="sm"
           icon="trash"
           iconPosition="left"
           (pressed)="onDelete()">
-        </app-button>
-        <app-button 
+        </ads-button>
+        <ads-button 
           label="View" 
           variant="info" 
           size="sm"
           icon="eye"
           iconPosition="left"
           (pressed)="onView()">
-        </app-button>
+        </ads-button>
       </div>
     `,
     props: {
@@ -397,19 +397,19 @@ export const SizeComparison: Story = {
       <div class="flex flex-col gap-4">
         <div class="flex items-center gap-4">
           <span class="w-16 text-sm text-gray-600">Small:</span>
-          <app-button label="Small" variant="primary" size="sm" (pressed)="onClick()"></app-button>
+          <ads-button label="Small" variant="primary" size="sm" (pressed)="onClick()"></ads-button>
         </div>
         <div class="flex items-center gap-4">
           <span class="w-16 text-sm text-gray-600">Medium:</span>
-          <app-button label="Medium" variant="primary" size="md" (pressed)="onClick()"></app-button>
+          <ads-button label="Medium" variant="primary" size="md" (pressed)="onClick()"></ads-button>
         </div>
         <div class="flex items-center gap-4">
           <span class="w-16 text-sm text-gray-600">Large:</span>
-          <app-button label="Large" variant="primary" size="lg" (pressed)="onClick()"></app-button>
+          <ads-button label="Large" variant="primary" size="lg" (pressed)="onClick()"></ads-button>
         </div>
         <div class="flex items-center gap-4">
           <span class="w-16 text-sm text-gray-600">XL:</span>
-          <app-button label="Extra Large" variant="primary" size="xl" (pressed)="onClick()"></app-button>
+          <ads-button label="Extra Large" variant="primary" size="xl" (pressed)="onClick()"></ads-button>
         </div>
       </div>
     `,
@@ -430,13 +430,13 @@ export const VariantShowcase: Story = {
   render: () => ({
     template: `
       <div class="grid grid-cols-2 gap-4">
-        <app-button label="Primary" variant="primary" size="md" (pressed)="onClick()"></app-button>
-        <app-button label="Secondary" variant="secondary" size="md" (pressed)="onClick()"></app-button>
-        <app-button label="Outline" variant="outline" size="md" (pressed)="onClick()"></app-button>
-        <app-button label="Info" variant="info" size="md" (pressed)="onClick()"></app-button>
-        <app-button label="Danger" variant="danger" size="md" (pressed)="onClick()"></app-button>
-        <app-button label="Success" variant="success" size="md" (pressed)="onClick()"></app-button>
-        <app-button label="Warning" variant="warning" size="md" (pressed)="onClick()"></app-button>
+        <ads-button label="Primary" variant="primary" size="md" (pressed)="onClick()"></ads-button>
+        <ads-button label="Secondary" variant="secondary" size="md" (pressed)="onClick()"></ads-button>
+        <ads-button label="Outline" variant="outline" size="md" (pressed)="onClick()"></ads-button>
+        <ads-button label="Info" variant="info" size="md" (pressed)="onClick()"></ads-button>
+        <ads-button label="Danger" variant="danger" size="md" (pressed)="onClick()"></ads-button>
+        <ads-button label="Success" variant="success" size="md" (pressed)="onClick()"></ads-button>
+        <ads-button label="Warning" variant="warning" size="md" (pressed)="onClick()"></ads-button>
       </div>
     `,
     props: {

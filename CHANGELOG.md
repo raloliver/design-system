@@ -12,8 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-Nothing yet. Add new work here as `-` bullets grouped under `### Added`, `### Changed`,
-`### Fixed`, `### Deprecated`, or `### Removed`.
+### Changed
+
+- **Selector prefix**: component selectors renamed from `app-*` to `ads-*` (`app-button` →
+  `ads-button`, `app-root` → `ads-root`), and the design-system project prefix in `angular.json`
+  is now `ads`. Templates and stories that still use the old `app-*` selectors must be updated.
 
 ## [0.1.0] - 2026-09-25
 

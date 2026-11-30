@@ -2,7 +2,7 @@
  * File: welcome.stories.ts
  * Project: design-system
  * Created: Friday, September 25th 2026, 7:07:25 pm
- * Last Modified: Friday, September 25th 2026, 7:29:30 pm
+ * Last Modified: Monday, November 30th 2026, 2:56:41 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -224,17 +224,17 @@ export const Home: Story = {
               component with Tailwind CSS v4 tokens, and every component documents itself here.
             </p>
             <div class="mt-8 flex flex-wrap items-center gap-3">
-              <app-button
+              <ads-button
                 label="Browse Atoms/Button"
                 variant="primary"
                 size="lg"
                 icon="arrow-right"
                 iconPosition="right"
                 (pressed)="onPressed()"
-              ></app-button>
-              <app-button label="Outline" variant="outline" size="lg"></app-button>
-              <app-button label="Disabled" variant="secondary" size="lg" [disabled]="true"></app-button>
-              <app-button label="Loading" variant="primary" size="lg" [loading]="true"></app-button>
+              ></ads-button>
+              <ads-button label="Outline" variant="outline" size="lg"></ads-button>
+              <ads-button label="Disabled" variant="secondary" size="lg" [disabled]="true"></ads-button>
+              <ads-button label="Loading" variant="primary" size="lg" [loading]="true"></ads-button>
             </div>
             <p class="mt-4 text-xs text-slate-400">
               The four buttons above are live instances of Atoms/Button. Click one and watch the

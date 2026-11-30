@@ -110,14 +110,14 @@ import { Button } from '@amde/design-system';
   selector: 'app-demo',
   imports: [Button],
   template: `
-    <app-button
+    <ads-button
       label="Save changes"
       variant="primary"
       size="md"
       icon="check"
       iconPosition="left"
       (pressed)="onSave()"
-    ></app-button>
+    ></ads-button>
   `,
 })
 export class Demo {
@@ -153,7 +153,7 @@ import '../src/styles.scss';
 
 ### `Button`
 
-Selector: `<app-button>` · Export: `Button` · Standalone · `OnPush` · Signal inputs
+Selector: `<ads-button>` · Export: `Button` · Standalone · `OnPush` · Signal inputs
 
 Renders a native `<button>` with seven colour variants, four sizes, an optional leading or trailing
 inline SVG icon, a loading spinner, a disabled state, and a full-width mode. Icons are inlined as
@@ -206,23 +206,23 @@ import { Button } from '@amde/design-system';
 
 ```html
 <!-- Destructive action -->
-<app-button label="Delete item" variant="danger" icon="trash" iconPosition="left"></app-button>
+<ads-button label="Delete item" variant="danger" icon="trash" iconPosition="left"></ads-button>
 
 <!-- Async submit -->
-<app-button
+<ads-button
   label="Saving"
   type="submit"
   variant="success"
   icon="check"
   [loading]="isSaving()"
   fullWidth
-></app-button>
+></ads-button>
 
 <!-- Disabled -->
-<app-button label="Unavailable" [disabled]="true"></app-button>
+<ads-button label="Unavailable" [disabled]="true"></ads-button>
 
 <!-- Icon-only. Pass a real label: it doubles as the accessible name. -->
-<app-button label="Open settings" icon="settings" variant="info"></app-button>
+<ads-button label="Open settings" icon="settings" variant="info"></ads-button>
 ```
 
 #### Accessibility
@@ -570,8 +570,8 @@ dependency.
 
 - [ ] Export the `ButtonVariant` and `ButtonSize` types — they are currently module-local, so
       consumers cannot type a variant string
-- [ ] Decide on the selector prefix: `app-` is an application convention and will collide with the
-      host app's own `app-*` selectors. `amde-` or `ds-` is the safer default
+- [x] Decide on the selector prefix: `ads-` is the chosen prefix — applied to every selector on
+      2026-11-30 (`ads-button`, `ads-root`), with `prefix: "ads"` set in `angular.json`
 - [ ] Rename `Button` → `ButtonComponent` to follow the Angular naming convention
 - [ ] Move components out of `src/app/` into a library-appropriate path
 
