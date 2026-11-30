@@ -2,7 +2,7 @@
  * File: welcome.stories.ts
  * Project: design-system
  * Created: Friday, September 25th 2026, 7:07:25 pm
- * Last Modified: Monday, November 30th 2026, 3:33:53 pm
+ * Last Modified: Monday, November 30th 2026, 4:02:30 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -173,7 +173,7 @@ const CONVENTIONS = [
   },
   {
     title: 'Signals all the way down',
-    body: 'input(), input.required(), output() and computed() instead of decorators. OnPush change detection, and protected members unless a consumer needs them.',
+    body: 'input(), input.required(), output() and computed() instead of decorators. No explicit change-detection strategy (signal-only templates), and protected members unless a consumer needs them.',
   },
   {
     title: 'Styling through Tailwind classes',

@@ -9,9 +9,9 @@
     "components": [
         {
             "name": "App",
-            "id": "component-App-369071a9b78c8771e13dd60216baabff2041e23a329443f7661c995693c0ac4cf6ccfa9509223c5a0a1eb4e11f9ce3266f96b9847ef3b9be7a2ff5d77d612313",
+            "id": "component-App-8026bb422db890088999d0d832c98dc53728ca2044acb12ffe60c8e86e48d47ef41ec4fdb969166b3229ef866133ad87cf5716dc293eb5432fe85c6949080b6b",
             "file": "src/app/app.ts",
-            "changeDetection": "ChangeDetectionStrategy.Eager",
+            "changeDetection": "ChangeDetectionStrategy.OnPush",
             "encapsulation": [],
             "entryComponents": [],
             "inputs": [],
@@ -41,7 +41,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 21,
+                    "line": 20,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -60,7 +60,7 @@
             "description": "",
             "rawdescription": "\n",
             "type": "component",
-            "sourceCode": "import { Component, signal, ChangeDetectionStrategy } from '@angular/core';\n\n@Component({\n  selector: 'ads-root',\n  templateUrl: './app.html',\n  changeDetection: ChangeDetectionStrategy.Eager,\n  styleUrl: './app.scss',\n})\nexport class App {\n  protected readonly title = signal('design-system');\n}\n",
+            "sourceCode": "import { Component, signal } from '@angular/core';\n\n@Component({\n  selector: 'ads-root',\n  templateUrl: './app.html',\n  styleUrl: './app.scss',\n})\nexport class App {\n  protected readonly title = signal('design-system');\n}\n",
             "styleUrl": "./app.scss",
             "assetsDirs": [],
             "styleUrlsData": [
@@ -79,7 +79,7 @@
         },
         {
             "name": "Button",
-            "id": "component-Button-7bbf65f4319db7dbc437fa54450d9dd0402423461ae29f4948dc105ae789afa632119ceb12df3a9c98bffd650d16dd5b3afc482454ffa153ec832661fe618d38",
+            "id": "component-Button-e3c4bac521dc5080d8a7b2bd443b6a7a6089a61f3fc5b38e3c9833fc2292cf6b872fa4ebaf2ac25b48db9d59ed67988e3457dab3a1dc77885b0b6613fd45a63e",
             "file": "src/app/atoms/button/button.ts",
             "changeDetection": "ChangeDetectionStrategy.OnPush",
             "encapsulation": [],
@@ -109,7 +109,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 173,
+                    "line": 172,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -127,7 +127,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 175,
+                    "line": 174,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -145,7 +145,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 176,
+                    "line": 175,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -163,7 +163,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 177,
+                    "line": 176,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -180,7 +180,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 169,
+                    "line": 168,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -198,7 +198,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 174,
+                    "line": 173,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -216,7 +216,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 172,
+                    "line": 171,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -234,7 +234,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 170,
+                    "line": 169,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -252,7 +252,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 171,
+                    "line": 170,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -271,7 +271,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 179,
+                    "line": 178,
                     "rawdescription": "\n",
                     "modifierKind": [
                         125,
@@ -284,14 +284,14 @@
                 {
                     "name": "classes",
                     "coverageIgnore": false,
-                    "defaultValue": "computed(() =>\r\n    [\r\n      ...BASE_CLASSES,\r\n      ...SIZE_CLASSES[this.size()],\r\n      ...VARIANT_CLASSES[this.variant()],\r\n      this.fullWidth() ? 'w-full' : '',\r\n    ]\r\n      .filter(Boolean)\r\n      .join(' '),\r\n  )",
+                    "defaultValue": "computed(() =>\n    [\n      ...BASE_CLASSES,\n      ...SIZE_CLASSES[this.size()],\n      ...VARIANT_CLASSES[this.variant()],\n      this.fullWidth() ? 'w-full' : '',\n    ]\n      .filter(Boolean)\n      .join(' '),\n  )",
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "unknown",
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 191,
+                    "line": 190,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -308,7 +308,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 202,
+                    "line": 201,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -325,7 +325,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 181,
+                    "line": 180,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -335,14 +335,14 @@
                 {
                     "name": "showLeftIcon",
                     "coverageIgnore": false,
-                    "defaultValue": "computed(\r\n    () => !!this.icon() && this.iconPosition() === 'left' && !this.loading(),\r\n  )",
+                    "defaultValue": "computed(\n    () => !!this.icon() && this.iconPosition() === 'left' && !this.loading(),\n  )",
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "unknown",
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 183,
+                    "line": 182,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -352,14 +352,14 @@
                 {
                     "name": "showRightIcon",
                     "coverageIgnore": false,
-                    "defaultValue": "computed(\r\n    () => !!this.icon() && this.iconPosition() === 'right' && !this.loading(),\r\n  )",
+                    "defaultValue": "computed(\n    () => !!this.icon() && this.iconPosition() === 'right' && !this.loading(),\n  )",
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "unknown",
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 187,
+                    "line": 186,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -384,7 +384,7 @@
                     "optional": false,
                     "returnType": "string",
                     "typeParameters": [],
-                    "line": 210,
+                    "line": 209,
                     "deprecated": false,
                     "deprecationMessage": "",
                     "rawdescription": "\n",
@@ -422,7 +422,7 @@
                     "optional": false,
                     "returnType": "void",
                     "typeParameters": [],
-                    "line": 204,
+                    "line": 203,
                     "deprecated": false,
                     "deprecationMessage": "",
                     "rawdescription": "\n",
@@ -455,7 +455,7 @@
             "description": "",
             "rawdescription": "\n",
             "type": "component",
-            "sourceCode": "import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';\r\n\r\ntype ButtonSize = 'sm' | 'md' | 'lg' | 'xl';\r\n\r\ntype ButtonVariant =\r\n  'primary' | 'secondary' | 'outline' | 'info' | 'danger' | 'success' | 'warning';\r\n\r\nconst BASE_CLASSES = [\r\n  'inline-flex',\r\n  'items-center',\r\n  'justify-center',\r\n  'font-medium',\r\n  'rounded-lg',\r\n  'border',\r\n  'transition-all',\r\n  'duration-200',\r\n  'ease-in-out',\r\n  'focus:outline-none',\r\n  'focus:ring-2',\r\n  'focus:ring-offset-2',\r\n  'disabled:opacity-50',\r\n  'disabled:cursor-not-allowed',\r\n  'disabled:pointer-events-none',\r\n  'active:scale-95',\r\n  'transform',\r\n];\r\n\r\nconst SIZE_CLASSES: Record<ButtonSize, string[]> = {\r\n  sm: ['px-3', 'py-1.5', 'text-sm', 'gap-1.5'],\r\n  md: ['px-4', 'py-2', 'text-sm', 'gap-2'],\r\n  lg: ['px-6', 'py-3', 'text-base', 'gap-2.5'],\r\n  xl: ['px-8', 'py-4', 'text-lg', 'gap-3'],\r\n};\r\n\r\nconst ICON_SIZE_CLASSES: Record<ButtonSize, string> = {\r\n  sm: 'w-4 h-4 shrink-0',\r\n  md: 'w-4 h-4 shrink-0',\r\n  lg: 'w-5 h-5 shrink-0',\r\n  xl: 'w-6 h-6 shrink-0',\r\n};\r\n\r\nconst VARIANT_CLASSES: Record<ButtonVariant, string[]> = {\r\n  primary: [\r\n    'bg-linear-to-br',\r\n    'from-primary-500',\r\n    'to-primary-700',\r\n    'text-white',\r\n    'border-primary-700',\r\n    'hover:from-primary-600',\r\n    'hover:to-primary-800',\r\n    'hover:border-primary-800',\r\n    'focus:ring-primary-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  secondary: [\r\n    'bg-linear-to-br',\r\n    'from-secondary-50',\r\n    'to-secondary-100',\r\n    'text-secondary-900',\r\n    'border-secondary-200',\r\n    'hover:from-secondary-100',\r\n    'hover:to-secondary-200',\r\n    'hover:border-secondary-300',\r\n    'focus:ring-secondary-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n    'dark:from-secondary-700',\r\n    'dark:to-secondary-600',\r\n    'dark:text-secondary-50',\r\n    'dark:hover:from-secondary-600',\r\n    'dark:hover:to-secondary-500',\r\n  ],\r\n  outline: [\r\n    'bg-transparent',\r\n    'text-primary-600',\r\n    'border-primary-600',\r\n    'hover:bg-primary-50',\r\n    'hover:border-primary-700',\r\n    'focus:ring-primary-500',\r\n  ],\r\n  info: [\r\n    'bg-transparent',\r\n    'text-secondary-700',\r\n    'border-transparent',\r\n    'hover:bg-secondary-100',\r\n    'hover:text-secondary-900',\r\n    'focus:ring-secondary-500',\r\n  ],\r\n  danger: [\r\n    'bg-linear-to-br',\r\n    'from-danger-500',\r\n    'to-danger-600',\r\n    'text-white',\r\n    'border-danger-600',\r\n    'hover:from-danger-600',\r\n    'hover:to-danger-700',\r\n    'hover:border-danger-700',\r\n    'focus:ring-danger-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  success: [\r\n    'bg-linear-to-br',\r\n    'from-success-500',\r\n    'to-success-600',\r\n    'text-white',\r\n    'border-success-600',\r\n    'hover:from-success-600',\r\n    'hover:to-success-700',\r\n    'hover:border-success-700',\r\n    'focus:ring-success-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  warning: [\r\n    'bg-linear-to-br',\r\n    'from-warning-500',\r\n    'to-warning-600',\r\n    'text-white',\r\n    'border-warning-600',\r\n    'hover:from-warning-600',\r\n    'hover:to-warning-700',\r\n    'hover:border-warning-700',\r\n    'focus:ring-warning-400',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n};\r\n\r\nconst ICON_PATHS: Record<string, string> = {\r\n  plus: 'M12 4v16m8-8H4',\r\n  minus: 'M20 12H4',\r\n  check: 'M5 13l4 4L19 7',\r\n  x: 'M6 18L18 6M6 6l12 12',\r\n  'arrow-right': 'M17 8l4 4m0 0l-4 4m4-4H3',\r\n  'arrow-left': 'M7 16l-4-4m0 0l4-4m-4 4h18',\r\n  download: 'M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4',\r\n  upload: 'M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12',\r\n  trash:\r\n    'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',\r\n  edit: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z',\r\n  eye: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',\r\n  heart:\r\n    'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',\r\n  star: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',\r\n  search: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',\r\n  menu: 'M4 6h16M4 12h16M4 18h16',\r\n  close: 'M6 18L18 6M6 6l12 12',\r\n  settings:\r\n    'M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5',\r\n};\r\n\r\n@Component({\r\n  selector: 'ads-button',\r\n  changeDetection: ChangeDetectionStrategy.OnPush,\r\n  templateUrl: './button.html',\r\n  styleUrl: './button.scss',\r\n})\r\nexport class Button {\r\n  public readonly label = input.required<string>();\r\n  public readonly type = input<'button' | 'submit' | 'reset'>('button');\r\n  public readonly variant = input<ButtonVariant>('primary');\r\n  public readonly size = input<ButtonSize>('md');\r\n  public readonly disabled = input(false);\r\n  public readonly loading = input(false);\r\n  public readonly fullWidth = input(false);\r\n  public readonly icon = input('');\r\n  public readonly iconPosition = input<'left' | 'right'>('left');\r\n\r\n  public readonly pressed = output<MouseEvent>();\r\n\r\n  protected readonly isInactive = computed(() => this.disabled() || this.loading());\r\n\r\n  protected readonly showLeftIcon = computed(\r\n    () => !!this.icon() && this.iconPosition() === 'left' && !this.loading(),\r\n  );\r\n\r\n  protected readonly showRightIcon = computed(\r\n    () => !!this.icon() && this.iconPosition() === 'right' && !this.loading(),\r\n  );\r\n\r\n  protected readonly classes = computed(() =>\r\n    [\r\n      ...BASE_CLASSES,\r\n      ...SIZE_CLASSES[this.size()],\r\n      ...VARIANT_CLASSES[this.variant()],\r\n      this.fullWidth() ? 'w-full' : '',\r\n    ]\r\n      .filter(Boolean)\r\n      .join(' '),\r\n  );\r\n\r\n  protected readonly iconClasses = computed(() => ICON_SIZE_CLASSES[this.size()]);\r\n\r\n  protected onClick(e: MouseEvent) {\r\n    if (!this.isInactive()) {\r\n      this.pressed.emit(e);\r\n    }\r\n  }\r\n\r\n  protected getIconPath(iconName: string): string {\r\n    return ICON_PATHS[iconName] ?? ICON_PATHS['plus'];\r\n  }\r\n}\r\n",
+            "sourceCode": "import { Component, computed, input, output } from '@angular/core';\n\ntype ButtonSize = 'sm' | 'md' | 'lg' | 'xl';\n\ntype ButtonVariant =\n  'primary' | 'secondary' | 'outline' | 'info' | 'danger' | 'success' | 'warning';\n\nconst BASE_CLASSES = [\n  'inline-flex',\n  'items-center',\n  'justify-center',\n  'font-medium',\n  'rounded-lg',\n  'border',\n  'transition-all',\n  'duration-200',\n  'ease-in-out',\n  'focus:outline-none',\n  'focus:ring-2',\n  'focus:ring-offset-2',\n  'disabled:opacity-50',\n  'disabled:cursor-not-allowed',\n  'disabled:pointer-events-none',\n  'active:scale-95',\n  'transform',\n];\n\nconst SIZE_CLASSES: Record<ButtonSize, string[]> = {\n  sm: ['px-3', 'py-1.5', 'text-sm', 'gap-1.5'],\n  md: ['px-4', 'py-2', 'text-sm', 'gap-2'],\n  lg: ['px-6', 'py-3', 'text-base', 'gap-2.5'],\n  xl: ['px-8', 'py-4', 'text-lg', 'gap-3'],\n};\n\nconst ICON_SIZE_CLASSES: Record<ButtonSize, string> = {\n  sm: 'w-4 h-4 shrink-0',\n  md: 'w-4 h-4 shrink-0',\n  lg: 'w-5 h-5 shrink-0',\n  xl: 'w-6 h-6 shrink-0',\n};\n\nconst VARIANT_CLASSES: Record<ButtonVariant, string[]> = {\n  primary: [\n    'bg-linear-to-br',\n    'from-primary-500',\n    'to-primary-700',\n    'text-white',\n    'border-primary-700',\n    'hover:from-primary-600',\n    'hover:to-primary-800',\n    'hover:border-primary-800',\n    'focus:ring-primary-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  secondary: [\n    'bg-linear-to-br',\n    'from-secondary-50',\n    'to-secondary-100',\n    'text-secondary-900',\n    'border-secondary-200',\n    'hover:from-secondary-100',\n    'hover:to-secondary-200',\n    'hover:border-secondary-300',\n    'focus:ring-secondary-500',\n    'shadow-sm',\n    'hover:shadow-md',\n    'dark:from-secondary-700',\n    'dark:to-secondary-600',\n    'dark:text-secondary-50',\n    'dark:hover:from-secondary-600',\n    'dark:hover:to-secondary-500',\n  ],\n  outline: [\n    'bg-transparent',\n    'text-primary-600',\n    'border-primary-600',\n    'hover:bg-primary-50',\n    'hover:border-primary-700',\n    'focus:ring-primary-500',\n  ],\n  info: [\n    'bg-transparent',\n    'text-secondary-700',\n    'border-transparent',\n    'hover:bg-secondary-100',\n    'hover:text-secondary-900',\n    'focus:ring-secondary-500',\n  ],\n  danger: [\n    'bg-linear-to-br',\n    'from-danger-500',\n    'to-danger-600',\n    'text-white',\n    'border-danger-600',\n    'hover:from-danger-600',\n    'hover:to-danger-700',\n    'hover:border-danger-700',\n    'focus:ring-danger-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  success: [\n    'bg-linear-to-br',\n    'from-success-500',\n    'to-success-600',\n    'text-white',\n    'border-success-600',\n    'hover:from-success-600',\n    'hover:to-success-700',\n    'hover:border-success-700',\n    'focus:ring-success-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  warning: [\n    'bg-linear-to-br',\n    'from-warning-500',\n    'to-warning-600',\n    'text-white',\n    'border-warning-600',\n    'hover:from-warning-600',\n    'hover:to-warning-700',\n    'hover:border-warning-700',\n    'focus:ring-warning-400',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n};\n\nconst ICON_PATHS: Record<string, string> = {\n  plus: 'M12 4v16m8-8H4',\n  minus: 'M20 12H4',\n  check: 'M5 13l4 4L19 7',\n  x: 'M6 18L18 6M6 6l12 12',\n  'arrow-right': 'M17 8l4 4m0 0l-4 4m4-4H3',\n  'arrow-left': 'M7 16l-4-4m0 0l4-4m-4 4h18',\n  download: 'M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4',\n  upload: 'M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12',\n  trash:\n    'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',\n  edit: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z',\n  eye: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',\n  heart:\n    'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',\n  star: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',\n  search: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',\n  menu: 'M4 6h16M4 12h16M4 18h16',\n  close: 'M6 18L18 6M6 6l12 12',\n  settings:\n    'M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5',\n};\n\n@Component({\n  selector: 'ads-button',\n  templateUrl: './button.html',\n  styleUrl: './button.scss',\n})\nexport class Button {\n  public readonly label = input.required<string>();\n  public readonly type = input<'button' | 'submit' | 'reset'>('button');\n  public readonly variant = input<ButtonVariant>('primary');\n  public readonly size = input<ButtonSize>('md');\n  public readonly disabled = input(false);\n  public readonly loading = input(false);\n  public readonly fullWidth = input(false);\n  public readonly icon = input('');\n  public readonly iconPosition = input<'left' | 'right'>('left');\n\n  public readonly pressed = output<MouseEvent>();\n\n  protected readonly isInactive = computed(() => this.disabled() || this.loading());\n\n  protected readonly showLeftIcon = computed(\n    () => !!this.icon() && this.iconPosition() === 'left' && !this.loading(),\n  );\n\n  protected readonly showRightIcon = computed(\n    () => !!this.icon() && this.iconPosition() === 'right' && !this.loading(),\n  );\n\n  protected readonly classes = computed(() =>\n    [\n      ...BASE_CLASSES,\n      ...SIZE_CLASSES[this.size()],\n      ...VARIANT_CLASSES[this.variant()],\n      this.fullWidth() ? 'w-full' : '',\n    ]\n      .filter(Boolean)\n      .join(' '),\n  );\n\n  protected readonly iconClasses = computed(() => ICON_SIZE_CLASSES[this.size()]);\n\n  protected onClick(e: MouseEvent) {\n    if (!this.isInactive()) {\n      this.pressed.emit(e);\n    }\n  }\n\n  protected getIconPath(iconName: string): string {\n    return ICON_PATHS[iconName] ?? ICON_PATHS['plus'];\n  }\n}\n",
             "styleUrl": "./button.scss",
             "assetsDirs": [],
             "styleUrlsData": [
@@ -496,7 +496,7 @@
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "[]",
-                "defaultValue": "[\r\n  'inline-flex',\r\n  'items-center',\r\n  'justify-center',\r\n  'font-medium',\r\n  'rounded-lg',\r\n  'border',\r\n  'transition-all',\r\n  'duration-200',\r\n  'ease-in-out',\r\n  'focus:outline-none',\r\n  'focus:ring-2',\r\n  'focus:ring-offset-2',\r\n  'disabled:opacity-50',\r\n  'disabled:cursor-not-allowed',\r\n  'disabled:pointer-events-none',\r\n  'active:scale-95',\r\n  'transform',\r\n]"
+                "defaultValue": "[\n  'inline-flex',\n  'items-center',\n  'justify-center',\n  'font-medium',\n  'rounded-lg',\n  'border',\n  'transition-all',\n  'duration-200',\n  'ease-in-out',\n  'focus:outline-none',\n  'focus:ring-2',\n  'focus:ring-offset-2',\n  'disabled:opacity-50',\n  'disabled:cursor-not-allowed',\n  'disabled:pointer-events-none',\n  'active:scale-95',\n  'transform',\n]"
             },
             {
                 "name": "ICON_PATHS",
@@ -507,7 +507,7 @@
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "Record<string, string>",
-                "defaultValue": "{\r\n  plus: 'M12 4v16m8-8H4',\r\n  minus: 'M20 12H4',\r\n  check: 'M5 13l4 4L19 7',\r\n  x: 'M6 18L18 6M6 6l12 12',\r\n  'arrow-right': 'M17 8l4 4m0 0l-4 4m4-4H3',\r\n  'arrow-left': 'M7 16l-4-4m0 0l4-4m-4 4h18',\r\n  download: 'M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4',\r\n  upload: 'M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12',\r\n  trash:\r\n    'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',\r\n  edit: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z',\r\n  eye: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',\r\n  heart:\r\n    'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',\r\n  star: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',\r\n  search: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',\r\n  menu: 'M4 6h16M4 12h16M4 18h16',\r\n  close: 'M6 18L18 6M6 6l12 12',\r\n  settings:\r\n    'M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5',\r\n}"
+                "defaultValue": "{\n  plus: 'M12 4v16m8-8H4',\n  minus: 'M20 12H4',\n  check: 'M5 13l4 4L19 7',\n  x: 'M6 18L18 6M6 6l12 12',\n  'arrow-right': 'M17 8l4 4m0 0l-4 4m4-4H3',\n  'arrow-left': 'M7 16l-4-4m0 0l4-4m-4 4h18',\n  download: 'M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4',\n  upload: 'M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12',\n  trash:\n    'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',\n  edit: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z',\n  eye: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',\n  heart:\n    'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',\n  star: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',\n  search: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',\n  menu: 'M4 6h16M4 12h16M4 18h16',\n  close: 'M6 18L18 6M6 6l12 12',\n  settings:\n    'M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5',\n}"
             },
             {
                 "name": "ICON_SIZE_CLASSES",
@@ -518,7 +518,7 @@
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "Record<ButtonSize, string>",
-                "defaultValue": "{\r\n  sm: 'w-4 h-4 shrink-0',\r\n  md: 'w-4 h-4 shrink-0',\r\n  lg: 'w-5 h-5 shrink-0',\r\n  xl: 'w-6 h-6 shrink-0',\r\n}"
+                "defaultValue": "{\n  sm: 'w-4 h-4 shrink-0',\n  md: 'w-4 h-4 shrink-0',\n  lg: 'w-5 h-5 shrink-0',\n  xl: 'w-6 h-6 shrink-0',\n}"
             },
             {
                 "name": "routes",
@@ -540,7 +540,7 @@
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "Record<ButtonSize, string[]>",
-                "defaultValue": "{\r\n  sm: ['px-3', 'py-1.5', 'text-sm', 'gap-1.5'],\r\n  md: ['px-4', 'py-2', 'text-sm', 'gap-2'],\r\n  lg: ['px-6', 'py-3', 'text-base', 'gap-2.5'],\r\n  xl: ['px-8', 'py-4', 'text-lg', 'gap-3'],\r\n}"
+                "defaultValue": "{\n  sm: ['px-3', 'py-1.5', 'text-sm', 'gap-1.5'],\n  md: ['px-4', 'py-2', 'text-sm', 'gap-2'],\n  lg: ['px-6', 'py-3', 'text-base', 'gap-2.5'],\n  xl: ['px-8', 'py-4', 'text-lg', 'gap-3'],\n}"
             },
             {
                 "name": "VARIANT_CLASSES",
@@ -551,7 +551,7 @@
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "Record<ButtonVariant, string[]>",
-                "defaultValue": "{\r\n  primary: [\r\n    'bg-linear-to-br',\r\n    'from-primary-500',\r\n    'to-primary-700',\r\n    'text-white',\r\n    'border-primary-700',\r\n    'hover:from-primary-600',\r\n    'hover:to-primary-800',\r\n    'hover:border-primary-800',\r\n    'focus:ring-primary-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  secondary: [\r\n    'bg-linear-to-br',\r\n    'from-secondary-50',\r\n    'to-secondary-100',\r\n    'text-secondary-900',\r\n    'border-secondary-200',\r\n    'hover:from-secondary-100',\r\n    'hover:to-secondary-200',\r\n    'hover:border-secondary-300',\r\n    'focus:ring-secondary-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n    'dark:from-secondary-700',\r\n    'dark:to-secondary-600',\r\n    'dark:text-secondary-50',\r\n    'dark:hover:from-secondary-600',\r\n    'dark:hover:to-secondary-500',\r\n  ],\r\n  outline: [\r\n    'bg-transparent',\r\n    'text-primary-600',\r\n    'border-primary-600',\r\n    'hover:bg-primary-50',\r\n    'hover:border-primary-700',\r\n    'focus:ring-primary-500',\r\n  ],\r\n  info: [\r\n    'bg-transparent',\r\n    'text-secondary-700',\r\n    'border-transparent',\r\n    'hover:bg-secondary-100',\r\n    'hover:text-secondary-900',\r\n    'focus:ring-secondary-500',\r\n  ],\r\n  danger: [\r\n    'bg-linear-to-br',\r\n    'from-danger-500',\r\n    'to-danger-600',\r\n    'text-white',\r\n    'border-danger-600',\r\n    'hover:from-danger-600',\r\n    'hover:to-danger-700',\r\n    'hover:border-danger-700',\r\n    'focus:ring-danger-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  success: [\r\n    'bg-linear-to-br',\r\n    'from-success-500',\r\n    'to-success-600',\r\n    'text-white',\r\n    'border-success-600',\r\n    'hover:from-success-600',\r\n    'hover:to-success-700',\r\n    'hover:border-success-700',\r\n    'focus:ring-success-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  warning: [\r\n    'bg-linear-to-br',\r\n    'from-warning-500',\r\n    'to-warning-600',\r\n    'text-white',\r\n    'border-warning-600',\r\n    'hover:from-warning-600',\r\n    'hover:to-warning-700',\r\n    'hover:border-warning-700',\r\n    'focus:ring-warning-400',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n}"
+                "defaultValue": "{\n  primary: [\n    'bg-linear-to-br',\n    'from-primary-500',\n    'to-primary-700',\n    'text-white',\n    'border-primary-700',\n    'hover:from-primary-600',\n    'hover:to-primary-800',\n    'hover:border-primary-800',\n    'focus:ring-primary-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  secondary: [\n    'bg-linear-to-br',\n    'from-secondary-50',\n    'to-secondary-100',\n    'text-secondary-900',\n    'border-secondary-200',\n    'hover:from-secondary-100',\n    'hover:to-secondary-200',\n    'hover:border-secondary-300',\n    'focus:ring-secondary-500',\n    'shadow-sm',\n    'hover:shadow-md',\n    'dark:from-secondary-700',\n    'dark:to-secondary-600',\n    'dark:text-secondary-50',\n    'dark:hover:from-secondary-600',\n    'dark:hover:to-secondary-500',\n  ],\n  outline: [\n    'bg-transparent',\n    'text-primary-600',\n    'border-primary-600',\n    'hover:bg-primary-50',\n    'hover:border-primary-700',\n    'focus:ring-primary-500',\n  ],\n  info: [\n    'bg-transparent',\n    'text-secondary-700',\n    'border-transparent',\n    'hover:bg-secondary-100',\n    'hover:text-secondary-900',\n    'focus:ring-secondary-500',\n  ],\n  danger: [\n    'bg-linear-to-br',\n    'from-danger-500',\n    'to-danger-600',\n    'text-white',\n    'border-danger-600',\n    'hover:from-danger-600',\n    'hover:to-danger-700',\n    'hover:border-danger-700',\n    'focus:ring-danger-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  success: [\n    'bg-linear-to-br',\n    'from-success-500',\n    'to-success-600',\n    'text-white',\n    'border-success-600',\n    'hover:from-success-600',\n    'hover:to-success-700',\n    'hover:border-success-700',\n    'focus:ring-success-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  warning: [\n    'bg-linear-to-br',\n    'from-warning-500',\n    'to-warning-600',\n    'text-white',\n    'border-warning-600',\n    'hover:from-warning-600',\n    'hover:to-warning-700',\n    'hover:border-warning-700',\n    'focus:ring-warning-400',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n}"
             }
         ],
         "functions": [],
@@ -608,7 +608,7 @@
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "[]",
-                    "defaultValue": "[\r\n  'inline-flex',\r\n  'items-center',\r\n  'justify-center',\r\n  'font-medium',\r\n  'rounded-lg',\r\n  'border',\r\n  'transition-all',\r\n  'duration-200',\r\n  'ease-in-out',\r\n  'focus:outline-none',\r\n  'focus:ring-2',\r\n  'focus:ring-offset-2',\r\n  'disabled:opacity-50',\r\n  'disabled:cursor-not-allowed',\r\n  'disabled:pointer-events-none',\r\n  'active:scale-95',\r\n  'transform',\r\n]"
+                    "defaultValue": "[\n  'inline-flex',\n  'items-center',\n  'justify-center',\n  'font-medium',\n  'rounded-lg',\n  'border',\n  'transition-all',\n  'duration-200',\n  'ease-in-out',\n  'focus:outline-none',\n  'focus:ring-2',\n  'focus:ring-offset-2',\n  'disabled:opacity-50',\n  'disabled:cursor-not-allowed',\n  'disabled:pointer-events-none',\n  'active:scale-95',\n  'transform',\n]"
                 },
                 {
                     "name": "ICON_PATHS",
@@ -619,7 +619,7 @@
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "Record<string, string>",
-                    "defaultValue": "{\r\n  plus: 'M12 4v16m8-8H4',\r\n  minus: 'M20 12H4',\r\n  check: 'M5 13l4 4L19 7',\r\n  x: 'M6 18L18 6M6 6l12 12',\r\n  'arrow-right': 'M17 8l4 4m0 0l-4 4m4-4H3',\r\n  'arrow-left': 'M7 16l-4-4m0 0l4-4m-4 4h18',\r\n  download: 'M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4',\r\n  upload: 'M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12',\r\n  trash:\r\n    'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',\r\n  edit: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z',\r\n  eye: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',\r\n  heart:\r\n    'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',\r\n  star: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',\r\n  search: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',\r\n  menu: 'M4 6h16M4 12h16M4 18h16',\r\n  close: 'M6 18L18 6M6 6l12 12',\r\n  settings:\r\n    'M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5',\r\n}"
+                    "defaultValue": "{\n  plus: 'M12 4v16m8-8H4',\n  minus: 'M20 12H4',\n  check: 'M5 13l4 4L19 7',\n  x: 'M6 18L18 6M6 6l12 12',\n  'arrow-right': 'M17 8l4 4m0 0l-4 4m4-4H3',\n  'arrow-left': 'M7 16l-4-4m0 0l4-4m-4 4h18',\n  download: 'M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4',\n  upload: 'M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12',\n  trash:\n    'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',\n  edit: 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z',\n  eye: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',\n  heart:\n    'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z',\n  star: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',\n  search: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',\n  menu: 'M4 6h16M4 12h16M4 18h16',\n  close: 'M6 18L18 6M6 6l12 12',\n  settings:\n    'M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5',\n}"
                 },
                 {
                     "name": "ICON_SIZE_CLASSES",
@@ -630,7 +630,7 @@
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "Record<ButtonSize, string>",
-                    "defaultValue": "{\r\n  sm: 'w-4 h-4 shrink-0',\r\n  md: 'w-4 h-4 shrink-0',\r\n  lg: 'w-5 h-5 shrink-0',\r\n  xl: 'w-6 h-6 shrink-0',\r\n}"
+                    "defaultValue": "{\n  sm: 'w-4 h-4 shrink-0',\n  md: 'w-4 h-4 shrink-0',\n  lg: 'w-5 h-5 shrink-0',\n  xl: 'w-6 h-6 shrink-0',\n}"
                 },
                 {
                     "name": "SIZE_CLASSES",
@@ -641,7 +641,7 @@
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "Record<ButtonSize, string[]>",
-                    "defaultValue": "{\r\n  sm: ['px-3', 'py-1.5', 'text-sm', 'gap-1.5'],\r\n  md: ['px-4', 'py-2', 'text-sm', 'gap-2'],\r\n  lg: ['px-6', 'py-3', 'text-base', 'gap-2.5'],\r\n  xl: ['px-8', 'py-4', 'text-lg', 'gap-3'],\r\n}"
+                    "defaultValue": "{\n  sm: ['px-3', 'py-1.5', 'text-sm', 'gap-1.5'],\n  md: ['px-4', 'py-2', 'text-sm', 'gap-2'],\n  lg: ['px-6', 'py-3', 'text-base', 'gap-2.5'],\n  xl: ['px-8', 'py-4', 'text-lg', 'gap-3'],\n}"
                 },
                 {
                     "name": "VARIANT_CLASSES",
@@ -652,7 +652,7 @@
                     "deprecated": false,
                     "deprecationMessage": "",
                     "type": "Record<ButtonVariant, string[]>",
-                    "defaultValue": "{\r\n  primary: [\r\n    'bg-linear-to-br',\r\n    'from-primary-500',\r\n    'to-primary-700',\r\n    'text-white',\r\n    'border-primary-700',\r\n    'hover:from-primary-600',\r\n    'hover:to-primary-800',\r\n    'hover:border-primary-800',\r\n    'focus:ring-primary-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  secondary: [\r\n    'bg-linear-to-br',\r\n    'from-secondary-50',\r\n    'to-secondary-100',\r\n    'text-secondary-900',\r\n    'border-secondary-200',\r\n    'hover:from-secondary-100',\r\n    'hover:to-secondary-200',\r\n    'hover:border-secondary-300',\r\n    'focus:ring-secondary-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n    'dark:from-secondary-700',\r\n    'dark:to-secondary-600',\r\n    'dark:text-secondary-50',\r\n    'dark:hover:from-secondary-600',\r\n    'dark:hover:to-secondary-500',\r\n  ],\r\n  outline: [\r\n    'bg-transparent',\r\n    'text-primary-600',\r\n    'border-primary-600',\r\n    'hover:bg-primary-50',\r\n    'hover:border-primary-700',\r\n    'focus:ring-primary-500',\r\n  ],\r\n  info: [\r\n    'bg-transparent',\r\n    'text-secondary-700',\r\n    'border-transparent',\r\n    'hover:bg-secondary-100',\r\n    'hover:text-secondary-900',\r\n    'focus:ring-secondary-500',\r\n  ],\r\n  danger: [\r\n    'bg-linear-to-br',\r\n    'from-danger-500',\r\n    'to-danger-600',\r\n    'text-white',\r\n    'border-danger-600',\r\n    'hover:from-danger-600',\r\n    'hover:to-danger-700',\r\n    'hover:border-danger-700',\r\n    'focus:ring-danger-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  success: [\r\n    'bg-linear-to-br',\r\n    'from-success-500',\r\n    'to-success-600',\r\n    'text-white',\r\n    'border-success-600',\r\n    'hover:from-success-600',\r\n    'hover:to-success-700',\r\n    'hover:border-success-700',\r\n    'focus:ring-success-500',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n  warning: [\r\n    'bg-linear-to-br',\r\n    'from-warning-500',\r\n    'to-warning-600',\r\n    'text-white',\r\n    'border-warning-600',\r\n    'hover:from-warning-600',\r\n    'hover:to-warning-700',\r\n    'hover:border-warning-700',\r\n    'focus:ring-warning-400',\r\n    'shadow-sm',\r\n    'hover:shadow-md',\r\n  ],\r\n}"
+                    "defaultValue": "{\n  primary: [\n    'bg-linear-to-br',\n    'from-primary-500',\n    'to-primary-700',\n    'text-white',\n    'border-primary-700',\n    'hover:from-primary-600',\n    'hover:to-primary-800',\n    'hover:border-primary-800',\n    'focus:ring-primary-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  secondary: [\n    'bg-linear-to-br',\n    'from-secondary-50',\n    'to-secondary-100',\n    'text-secondary-900',\n    'border-secondary-200',\n    'hover:from-secondary-100',\n    'hover:to-secondary-200',\n    'hover:border-secondary-300',\n    'focus:ring-secondary-500',\n    'shadow-sm',\n    'hover:shadow-md',\n    'dark:from-secondary-700',\n    'dark:to-secondary-600',\n    'dark:text-secondary-50',\n    'dark:hover:from-secondary-600',\n    'dark:hover:to-secondary-500',\n  ],\n  outline: [\n    'bg-transparent',\n    'text-primary-600',\n    'border-primary-600',\n    'hover:bg-primary-50',\n    'hover:border-primary-700',\n    'focus:ring-primary-500',\n  ],\n  info: [\n    'bg-transparent',\n    'text-secondary-700',\n    'border-transparent',\n    'hover:bg-secondary-100',\n    'hover:text-secondary-900',\n    'focus:ring-secondary-500',\n  ],\n  danger: [\n    'bg-linear-to-br',\n    'from-danger-500',\n    'to-danger-600',\n    'text-white',\n    'border-danger-600',\n    'hover:from-danger-600',\n    'hover:to-danger-700',\n    'hover:border-danger-700',\n    'focus:ring-danger-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  success: [\n    'bg-linear-to-br',\n    'from-success-500',\n    'to-success-600',\n    'text-white',\n    'border-success-600',\n    'hover:from-success-600',\n    'hover:to-success-700',\n    'hover:border-success-700',\n    'focus:ring-success-500',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n  warning: [\n    'bg-linear-to-br',\n    'from-warning-500',\n    'to-warning-600',\n    'text-white',\n    'border-warning-600',\n    'hover:from-warning-600',\n    'hover:to-warning-700',\n    'hover:border-warning-700',\n    'focus:ring-warning-400',\n    'shadow-sm',\n    'hover:shadow-md',\n  ],\n}"
                 }
             ],
             "src/app/app.routes.ts": [

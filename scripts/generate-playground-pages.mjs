@@ -2,7 +2,7 @@
  * File: generate-playground-pages.mjs
  * Project: @amde/design-system
  * Created: Monday, November 30th 2026, 11:22:35 am
- * Last Modified: Monday, November 30th 2026, 3:01:38 pm
+ * Last Modified: Monday, November 30th 2026, 4:02:30 pm
  * Copyright © 2026 AMDE Agência
  *
  * Scans the design-system component tiers (src/app/{atoms,molecules,organisms})
@@ -62,9 +62,7 @@ const formatStamp = (date) => {
   ];
   const day = date.getDate();
   const ordinal =
-    day % 100 >= 11 && day % 100 <= 13
-      ? 'th'
-      : ({ 1: 'st', 2: 'nd', 3: 'rd' }[day % 10] ?? 'th');
+    day % 100 >= 11 && day % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[day % 10] ?? 'th');
   let hours = date.getHours();
   const meridiem = hours >= 12 ? 'pm' : 'am';
   hours = hours % 12 || 12;
@@ -167,12 +165,11 @@ const seedPageFiles = (entry) => {
   writeIfMissing(
     join(pageDir, `${base}.ts`),
     `${header(`${base}.ts`)}
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { ${pascalCase(name)} } from '${alias}';
 
 @Component({
   selector: '${pageSelector}',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [${pascalCase(name)}],
   templateUrl: './${base}.html',
   styleUrl: './${base}.scss',

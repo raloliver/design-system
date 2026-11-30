@@ -36,7 +36,7 @@ interfaces at [AMDE Agência](https://github.com/amdebr).
 | Layer           | Choice                                    | Notes                                                                                   |
 | --------------- | ----------------------------------------- | --------------------------------------------------------------------------------------- |
 | Framework       | **Angular 22.3**                          | Standalone components, signal APIs, zoneless (no `zone.js`)                             |
-| Component model | Standalone + `OnPush`                     | No `NgModule`s anywhere in the library                                                  |
+| Component model | Standalone                                 | No `NgModule`s anywhere in the library; no explicit change-detection strategy       |
 | State           | Signal APIs                               | `input()`, `input.required()`, `output()`, `computed()` — no decorators                 |
 | Language        | **TypeScript 6.0**                        | `strict`, `strictTemplates`, `noImplicitOverride`, `noPropertyAccessFromIndexSignature` |
 | Styling         | **Tailwind CSS 4.3**                      | CSS-first config via `@theme` — there is no `tailwind.config.js`                        |
@@ -153,7 +153,7 @@ import '../src/styles.scss';
 
 ### `Button`
 
-Selector: `<ads-button>` · Export: `Button` · Standalone · `OnPush` · Signal inputs
+Selector: `<ads-button>` · Export: `Button` · Standalone · Signal inputs
 
 Renders a native `<button>` with seven colour variants, four sizes, an optional leading or trailing
 inline SVG icon, a loading spinner, a disabled state, and a full-width mode. Icons are inlined as
@@ -473,7 +473,8 @@ npx prettier --write .
 
 1. **Signals, not decorators.** Use `input()`, `input.required()`, `output()`, and `computed()`. No
    `@Input`, `@Output`, or `ngOnChanges` in new components.
-2. **`OnPush` everywhere.** Every component sets `changeDetection: ChangeDetectionStrategy.OnPush`.
+2. **No explicit change-detection strategy.** Components rely on signal inputs and zoneless;
+   Angular 22's default (`Eager`) is enough, so never set `changeDetection` explicitly.
 3. **Standalone only.** No `NgModule`. List dependencies in the component's `imports` array.
 4. **Tailwind classes in the component, tokens in `styles.scss`.** Variant and size styling is
    driven by `Record<Variant, string[]>` lookup maps, not `@Input`-driven conditionals. Never hardcode
