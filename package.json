@@ -4,10 +4,13 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "playground": "ng serve playground",
     "build": "ng build",
+    "build:playground": "ng build playground",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "typecheck": "tsc -p .storybook/tsconfig.json --noEmit",
+    "playground:sync": "node scripts/generate-playground-pages.mjs",
     "storybook": "ng run design-system:storybook",
     "build-storybook": "ng run design-system:build-storybook",
     "version:patch": "npm version patch",

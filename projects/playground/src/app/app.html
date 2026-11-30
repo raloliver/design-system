@@ -1,0 +1,22 @@
+<!--
+File: app.html
+Project: @amde/design-system
+Created: Monday, November 30th 2026, 11:05:57 am
+Last Modified: Monday, November 30th 2026, 2:18:00 pm
+Copyright © 2026 AMDE Agência
+
+Playground shell: one demo page per design-system component folder, routed at
+/<tier>/<name> (e.g. /atoms/button). The component list lives in demo/inventory.ts.
+-->
+
+<div class="min-h-dvh bg-slate-50 font-sans text-slate-900 antialiased">
+  <header class="border-b border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-10 py-4">
+      <a routerLink="/home" class="text-sm font-bold tracking-tight text-slate-900">playground</a>
+      <p class="text-xs text-slate-400">component demos before Storybook</p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-5xl px-10 py-10">
+    <router-outlet />
+  </main>
+</div>
