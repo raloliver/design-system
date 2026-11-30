@@ -12,7 +12,7 @@
     "typecheck": "tsc -p .storybook/tsconfig.json --noEmit",
     "playground:sync": "node scripts/generate-playground-pages.mjs",
     "storybook": "ng run design-system:storybook",
-    "storybook:build": "ng run design-system:build-storybook",
+    "build-storybook": "ng run design-system:build-storybook",
     "version:patch": "npm version patch",
     "version:minor": "npm version minor",
     "version:major": "npm version major",
