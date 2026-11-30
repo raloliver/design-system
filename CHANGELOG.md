@@ -24,7 +24,7 @@ First release. Ships the Button atom, the design token layer, and the Storybook 
 
 ### Added
 
-- **Button atom** (`app-button`) with 7 variants (`primary`, `secondary`, `outline`, `info`,
+- **Button atom** (`ads-button`) with 7 variants (`primary`, `secondary`, `outline`, `info`,
   `danger`, `success`, `warning`) and 4 sizes (`sm`, `md`, `lg`, `xl`).
 - Signal-based API: 9 inputs via `input()` / `input.required()` and 1 output via `output()`. No
   decorators, no `NgModule`, `OnPush` throughout.
@@ -55,8 +55,8 @@ First release. Ships the Button atom, the design token layer, and the Storybook 
 
 - The `Button` class is exported without the `Component` suffix, and `ButtonVariant` / `ButtonSize`
   are not exported, so consumers cannot type a variant string.
-- The selector prefix is `app-`, an application convention that will collide with a host app's own
-  `app-*` selectors.
+- The selector prefix is `ads-`, an application convention that will collide with a host app's own
+  `ads-*` selectors.
 - `dark:` classes on the `secondary` variant resolve to `prefers-color-scheme` because no
   `@custom-variant dark` is registered, so dark mode cannot be toggled or previewed.
 - `aria-label` is bound directly to `label` with no fallback, so `label=""` yields an empty

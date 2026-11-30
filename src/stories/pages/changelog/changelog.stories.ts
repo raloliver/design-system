@@ -1,8 +1,8 @@
 /*
  * File: changelog.stories.ts
- * Project: design-system
+ * Project: @amde/design-system
  * Created: Friday, September 25th 2026, 8:10:00 pm
- * Last Modified: Friday, September 25th 2026, 9:15:46 pm
+ * Last Modified: Monday, November 30th 2026, 3:19:15 pm
  * Copyright © 2026 AMDE Agência
  */
 
@@ -63,6 +63,19 @@ const LINKS = {
  * and tag — the summary here is a digest of that release, not a second changelog.
  */
 const RELEASES: Release[] = [
+  {
+    version: 'Unreleased',
+    sections: [
+      {
+        heading: 'Changed',
+        items: [
+          {
+            text: 'Selector prefix: component selectors renamed from app-* to ads-* (app-button → ads-button, app-root → ads-root), and the design-system project prefix in angular.json is now ads. Templates and stories that still use the old app-* selectors must be updated.',
+          },
+        ],
+      },
+    ],
+  },
   {
     version: '0.1.0',
     date: '2026-09-25',

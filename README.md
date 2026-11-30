@@ -107,7 +107,7 @@ import { Component } from '@angular/core';
 import { Button } from '@amde/design-system';
 
 @Component({
-  selector: 'app-demo',
+  selector: 'ads-demo',
   imports: [Button],
   template: `
     <ads-button
@@ -479,7 +479,7 @@ npx prettier --write .
    driven by `Record<Variant, string[]>` lookup maps, not `@Input`-driven conditionals. Never hardcode
    a colour that already exists as a token.
 5. **No `tailwind.config.js`.** Tailwind v4 is configured CSS-first via `@theme`.
-6. **Class names do not need the `app-` prefix** in a consuming app — Angular's emulated
+6. **Class names do not need the `ads-` prefix** in a consuming app — Angular's emulated
    encapsulation scopes component styles automatically.
 7. **Suppress events when inactive.** Guard `output.emit()` behind a computed `isInactive` so
    `disabled` and `loading` never fire.
