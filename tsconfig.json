@@ -26,6 +26,9 @@
     },
     {
       "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/playground/tsconfig.app.json"
     }
   ]
 }

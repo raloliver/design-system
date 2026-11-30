@@ -9,7 +9,7 @@
     "components": [
         {
             "name": "App",
-            "id": "component-App-f5b9e629da19bd50d4a21bde7e50e961ab32293600a37b324c9264941cf9ba9795ab8b4a32b1462e403e73dc4720188a9a10cd2479a8faf407dcb5601400aac2",
+            "id": "component-App-5dc53e5160b4f71c6d438de39b00454210d100b615324b90c5922888630b6577849b19d40dc39c6f162da91129a05dc5a0271cdd7950e76369765eace309ed80",
             "file": "src/app/app.ts",
             "encapsulation": [],
             "entryComponents": [],
@@ -40,7 +40,7 @@
                     "indexKey": "",
                     "optional": false,
                     "description": "",
-                    "line": 19,
+                    "line": 20,
                     "rawdescription": "\n",
                     "modifierKind": [
                         124,
@@ -55,20 +55,16 @@
             "hostBindings": [],
             "hostListeners": [],
             "standalone": true,
-            "imports": [
-                {
-                    "name": "Button"
-                }
-            ],
+            "imports": [],
             "description": "",
             "rawdescription": "\n",
             "type": "component",
-            "sourceCode": "import { Component, signal } from '@angular/core';\r\nimport { Button } from './atoms/button/button';\r\n\r\n@Component({\r\n  selector: 'app-root',\r\n  imports: [Button],\r\n  templateUrl: './app.html',\r\n  styleUrl: './app.scss',\r\n})\r\nexport class App {\r\n  protected readonly title = signal('design-system');\r\n}\r\n",
+            "sourceCode": "import { Component, signal } from '@angular/core';\n\n@Component({\n  selector: 'app-root',\n  templateUrl: './app.html',\n  styleUrl: './app.scss',\n})\nexport class App {\n  protected readonly title = signal('design-system');\n}\n",
             "styleUrl": "./app.scss",
             "assetsDirs": [],
             "styleUrlsData": [
                 {
-                    "data": "/*\r\n * File: app.scss\r\n * Project: design-system\r\n * Created: Friday, August 28th 2026, 9:20:44 am\r\n * Last Modified: Friday, August 28th 2026, 9:45:11 am\r\n * Copyright © 2026 AMDE Agência\r\n */\r\n\r\n",
+                    "data": "/*\r\n * File: app.scss\r\n * Project: @amde/design-system\r\n * Created: Friday, August 28th 2026, 9:20:44 am\r\n * Last Modified: Monday, November 30th 2026, 2:20:22 pm\r\n * Copyright © 2026 AMDE Agência\r\n */\r\n",
                     "styleUrl": "./app.scss"
                 }
             ],
@@ -76,14 +72,9 @@
             "extends": [],
             "relationships": {
                 "incoming": [],
-                "outgoing": [
-                    {
-                        "name": "Button",
-                        "type": "component"
-                    }
-                ]
+                "outgoing": []
             },
-            "templateData": "<!--\r\nFile: app.html\r\nProject: design-system\r\nCreated: Friday, August 28th 2026, 9:20:44 am\r\nLast Modified: Friday, September 25th 2026, 1:57:47 pm\r\nCopyright © 2026 AMDE Agência\r\n-->\r\n<div class=\"flex min-h-dvh flex-col items-center justify-center gap-2\">\r\n  <div class=\"flex flex-wrap items-center justify-center gap-2\">\r\n    <app-button label=\"Small\" size=\"sm\" />\r\n    <app-button label=\"Medium\" variant=\"info\" size=\"md\" />\r\n    <app-button label=\"Large\" variant=\"info\" size=\"lg\" />\r\n    <app-button label=\"X-Large\" variant=\"info\" size=\"xl\" />\r\n  </div>\r\n\r\n  <div class=\"flex flex-wrap items-center justify-center gap-2\">\r\n    <app-button label=\"Loading\" [loading]=\"true\" variant=\"outline\" />\r\n  </div>\r\n\r\n  <div class=\"flex flex-wrap items-center justify-center gap-2\">\r\n    <app-button label=\"Primary\" />\r\n    <app-button label=\"Secondary\" variant=\"secondary\" />\r\n    <app-button label=\"Danger\" variant=\"danger\" />\r\n    <app-button label=\"Outline\" variant=\"outline\" />\r\n    <app-button label=\"Info\" variant=\"info\" />\r\n    <app-button label=\"Success\" variant=\"success\" />\r\n    <app-button label=\"Warning\" variant=\"warning\" />\r\n  </div>\r\n\r\n  <div class=\"flex flex-wrap items-center justify-center gap-2\">\r\n    <app-button label=\"plus\" icon=\"plus\" variant=\"outline\" />\r\n    <app-button label=\"minus\" icon=\"minus\" variant=\"outline\" />\r\n    <app-button label=\"check\" icon=\"check\" variant=\"outline\" />\r\n    <app-button label=\"x\" icon=\"x\" variant=\"outline\" />\r\n    <app-button label=\"arrow-right\" icon=\"arrow-right\" variant=\"outline\" />\r\n    <app-button label=\"arrow-left\" icon=\"arrow-left\" variant=\"outline\" />\r\n    <app-button label=\"download\" icon=\"download\" variant=\"outline\" />\r\n    <app-button label=\"upload\" icon=\"upload\" variant=\"outline\" />\r\n    <app-button label=\"trash\" icon=\"trash\" variant=\"outline\" />\r\n    <app-button label=\"edit\" icon=\"edit\" variant=\"outline\" />\r\n    <app-button label=\"eye\" icon=\"eye\" variant=\"outline\" />\r\n    <app-button label=\"heart\" icon=\"heart\" variant=\"outline\" />\r\n    <app-button label=\"star\" icon=\"star\" variant=\"outline\" />\r\n    <app-button label=\"search\" icon=\"search\" variant=\"outline\" />\r\n    <app-button label=\"menu\" icon=\"menu\" variant=\"outline\" />\r\n    <app-button label=\"close\" icon=\"close\" variant=\"outline\" />\r\n    <app-button label=\"settings\" icon=\"settings\" variant=\"outline\" />\r\n  </div>\r\n</div>\r\n"
+            "templateData": "<!--\nFile: app.html\nProject: @amde/design-system\nCreated: Friday, August 28th 2026, 9:20:44 am\nLast Modified: Monday, November 30th 2026, 2:19:58 pm\nCopyright © 2026 AMDE Agência\n\nThe all-in-one demo gallery moved to the playground project. This page only\npoints at the two live surfaces: the playground dev server and Storybook.\n-->\n\n<div\n  class=\"flex min-h-dvh flex-col items-center justify-center gap-4 bg-white font-sans text-slate-900 antialiased\"\n>\n  <p class=\"text-xs font-semibold uppercase tracking-[0.2em] text-primary-600\">Design System</p>\n  <h1 class=\"text-4xl font-bold tracking-tight\">{{ title() }}</h1>\n  <p class=\"max-w-xl text-center text-sm leading-relaxed text-slate-600\">\n    This application hosts the component library source. Component demos live in the playground\n    project; this page is only a placeholder.\n  </p>\n  <div class=\"mt-2 space-y-1 text-center text-sm text-slate-600\">\n    <p>\n      <code class=\"rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs\">npm run playground</code>\n      → http://localhost:4200\n    </p>\n    <p>\n      <code class=\"rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs\">npm run storybook</code>\n      → http://localhost:6006\n    </p>\n  </div>\n</div>\n"
         },
         {
             "name": "Button",
@@ -475,12 +466,7 @@
             "stylesData": "",
             "extends": [],
             "relationships": {
-                "incoming": [
-                    {
-                        "name": "App",
-                        "type": "component"
-                    }
-                ],
+                "incoming": [],
                 "outgoing": []
             },
             "templateData": "<!--\r\nFile: button.html\r\nProject: design-system\r\nCreated: Friday, August 28th 2026, 9:27:01 am\r\nLast Modified: Friday, September 25th 2026, 9:28:30 pm\r\nCopyright © 2026 AMDE Agência\r\n-->\r\n\r\n<button\r\n  [attr.type]=\"type()\"\r\n  [class]=\"classes()\"\r\n  [disabled]=\"isInactive()\"\r\n  (click)=\"onClick($event)\"\r\n  [attr.aria-label]=\"label()\"\r\n  [attr.aria-busy]=\"loading()\"\r\n  [attr.aria-disabled]=\"isInactive()\"\r\n>\r\n  @if (loading()) {\r\n    <svg\r\n      class=\"animate-spin -ml-1 mr-2\"\r\n      [class]=\"iconClasses()\"\r\n      xmlns=\"http://www.w3.org/2000/svg\"\r\n      fill=\"none\"\r\n      viewBox=\"0 0 24 24\"\r\n    >\r\n      <circle\r\n        class=\"opacity-25\"\r\n        cx=\"12\"\r\n        cy=\"12\"\r\n        r=\"10\"\r\n        stroke=\"currentColor\"\r\n        stroke-width=\"4\"\r\n      ></circle>\r\n      <path\r\n        class=\"opacity-75\"\r\n        fill=\"currentColor\"\r\n        d=\"M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z\"\r\n      ></path>\r\n    </svg>\r\n  }\r\n\r\n  @if (showLeftIcon()) {\r\n    <svg\r\n      [class]=\"iconClasses()\"\r\n      xmlns=\"http://www.w3.org/2000/svg\"\r\n      fill=\"none\"\r\n      viewBox=\"0 0 24 24\"\r\n      stroke=\"currentColor\"\r\n    >\r\n      <path\r\n        stroke-linecap=\"round\"\r\n        stroke-linejoin=\"round\"\r\n        stroke-width=\"2\"\r\n        [attr.d]=\"getIconPath(icon())\"\r\n      ></path>\r\n    </svg>\r\n  }\r\n\r\n  <span [class]=\"loading() ? 'opacity-50' : ''\">\r\n    {{ label() }}\r\n  </span>\r\n\r\n  @if (showRightIcon()) {\r\n    <svg\r\n      [class]=\"iconClasses()\"\r\n      xmlns=\"http://www.w3.org/2000/svg\"\r\n      fill=\"none\"\r\n      viewBox=\"0 0 24 24\"\r\n      stroke=\"currentColor\"\r\n    >\r\n      <path\r\n        stroke-linecap=\"round\"\r\n        stroke-linejoin=\"round\"\r\n        stroke-width=\"2\"\r\n        [attr.d]=\"getIconPath(icon())\"\r\n      ></path>\r\n    </svg>\r\n  }\r\n</button>\r\n"

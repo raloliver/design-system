@@ -1,49 +1,31 @@
 <!--
 File: app.html
-Project: design-system
+Project: @amde/design-system
 Created: Friday, August 28th 2026, 9:20:44 am
-Last Modified: Friday, September 25th 2026, 1:57:47 pm
+Last Modified: Monday, November 30th 2026, 2:19:58 pm
 Copyright © 2026 AMDE Agência
+
+The all-in-one demo gallery moved to the playground project. This page only
+points at the two live surfaces: the playground dev server and Storybook.
 -->
-<div class="flex min-h-dvh flex-col items-center justify-center gap-2">
-  <div class="flex flex-wrap items-center justify-center gap-2">
-    <app-button label="Small" size="sm" />
-    <app-button label="Medium" variant="info" size="md" />
-    <app-button label="Large" variant="info" size="lg" />
-    <app-button label="X-Large" variant="info" size="xl" />
-  </div>
 
-  <div class="flex flex-wrap items-center justify-center gap-2">
-    <app-button label="Loading" [loading]="true" variant="outline" />
-  </div>
-
-  <div class="flex flex-wrap items-center justify-center gap-2">
-    <app-button label="Primary" />
-    <app-button label="Secondary" variant="secondary" />
-    <app-button label="Danger" variant="danger" />
-    <app-button label="Outline" variant="outline" />
-    <app-button label="Info" variant="info" />
-    <app-button label="Success" variant="success" />
-    <app-button label="Warning" variant="warning" />
-  </div>
-
-  <div class="flex flex-wrap items-center justify-center gap-2">
-    <app-button label="plus" icon="plus" variant="outline" />
-    <app-button label="minus" icon="minus" variant="outline" />
-    <app-button label="check" icon="check" variant="outline" />
-    <app-button label="x" icon="x" variant="outline" />
-    <app-button label="arrow-right" icon="arrow-right" variant="outline" />
-    <app-button label="arrow-left" icon="arrow-left" variant="outline" />
-    <app-button label="download" icon="download" variant="outline" />
-    <app-button label="upload" icon="upload" variant="outline" />
-    <app-button label="trash" icon="trash" variant="outline" />
-    <app-button label="edit" icon="edit" variant="outline" />
-    <app-button label="eye" icon="eye" variant="outline" />
-    <app-button label="heart" icon="heart" variant="outline" />
-    <app-button label="star" icon="star" variant="outline" />
-    <app-button label="search" icon="search" variant="outline" />
-    <app-button label="menu" icon="menu" variant="outline" />
-    <app-button label="close" icon="close" variant="outline" />
-    <app-button label="settings" icon="settings" variant="outline" />
+<div
+  class="flex min-h-dvh flex-col items-center justify-center gap-4 bg-white font-sans text-slate-900 antialiased"
+>
+  <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary-600">Design System</p>
+  <h1 class="text-4xl font-bold tracking-tight">{{ title() }}</h1>
+  <p class="max-w-xl text-center text-sm leading-relaxed text-slate-600">
+    This application hosts the component library source. Component demos live in the playground
+    project; this page is only a placeholder.
+  </p>
+  <div class="mt-2 space-y-1 text-center text-sm text-slate-600">
+    <p>
+      <code class="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs">npm run playground</code>
+      → http://localhost:4200
+    </p>
+    <p>
+      <code class="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs">npm run storybook</code>
+      → http://localhost:6006
+    </p>
   </div>
 </div>
